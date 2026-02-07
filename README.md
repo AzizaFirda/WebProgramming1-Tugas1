@@ -1,6 +1,9 @@
 # LUXORA - Premium E-Commerce Website
 
-![LUXORA Preview](screenshot-mockup.png)
+![LUXORA Preview](assets/pict1.png)
+
+---
+![LUXORA Preview](assets/pict2.png)
 
 ## 📋 Deskripsi
 
